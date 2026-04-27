@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  turbopack: {
+    resolveAlias: {
+      canvas: "./empty-module.js",
+      encoding: "./empty-module.js",
+    },
+  },
 };
 
 export default nextConfig;
